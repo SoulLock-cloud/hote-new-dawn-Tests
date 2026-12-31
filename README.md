@@ -1,11 +1,11 @@
 # Hero of the Empire: New Dawn Test versions.
 
-**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Reforged 0.61b download](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61b/HOTE.New.Dawn.0.61b.w3x)** ·
+**[📋 Changelog / patch notes](CHANGELOG.md)** ·
 
 ## Downloads
 
 New Dawn continues Darky 0.56c as a custom map for Warcraft III.
 | Download | Use it for |
 | --- | --- |
-| [New Dawn 0.61b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61b/HOTE.New.Dawn.0.61b.w3x) | Regular Warcraft III: Reforged matches (HD or Classic graphics) |
+| [New Dawn 0.61b Test 3](https://drive.google.com/file/d/1e-ebklRshA4rr7KTlnXzoMxkUB9ufQLT/view?usp=sharing) | 
 
