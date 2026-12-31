@@ -1,3 +1,350 @@
+# Hero of the Empire: New Dawn 0.61b Test 3.
+Changes:
+================================================================
+HEROES
+================================================================
+
+
+
+KAEL
+----
+
+
+ARCANE STAMINA 
+
+
+Level | Bonus maximum mana
+------|-------------------------------------------
+  1   | +500
+  2   | +1,000
+  3   | +2,000
+  4   | +3,000
+  5   | +5,000
+  6   | +7,500
+  7   | +10,000
+  8   | +15,000
+  9   | +20,000 + (1,000 x Hero Growth)
+
+FORKED LIGHTNING 
+
+
+Level | Spell damage per target       | Maximum targets
+------|-------------------------------|----------------
+  1   | 400                           | 2
+  2   | 600                           | 3
+  3   | 800                           | 4
+  4   | 1,000                         | 5
+  5   | 1,200                         | 6
+  6   | 1,400                         | 7
+  7   | 1,600                         | 8
+  8   | 1,800                         | 9
+  9   | 2,000 + 20% of maximum mana    | 10
+
+MANA REPLENISH 
+
+Level | Mana regeneration per second
+------|-----------------------------------
+  1   | 5
+  2   | 10
+  3   | 20
+  4   | 30
+  5   | 40
+  6   | 50
+  7   | 70
+  8   | 90
+  9   | 100 + 1% of maximum mana
+
+
+
+
+FALLEN PRINCE 
+---------------------------------------------
+
+
+HOLY LIGHT -> DEATH COIL 
+- Enemy-target spell damage; heal the caster for 50% of calculated
+  damage before target reductions, 0.5 seconds after dealing damage.
+- Damage = total STR x (skill rank + 0.41 x Domination).
+
+
+RUTHLESS FIGHTING 
+- Landed basic attack adds one stack.
+  Growth Level is the maximum.
+
+- Bonus per stack:
+Rank | STR | AGI | Attack damage
+  1  |  1  |  0  |   0
+  2  |  2  |  0  |  10
+  3  |  2  |  1  |  20
+  4  |  3  |  1  |  20
+  5  |  3  |  1  |  30
+  6  |  4  |  1  |  40
+  7  |  4  |  2  |  40
+  8  |  5  |  2  |  50
+  9  |  6  |  2  |  60
+
+RETRIBUTION AURA -> AURA OF DEATH
+- Native 900-radius allied attack/movement speed aura.
+
+Rank | Attack speed % | Move speed %
+  1  | 15             | 3
+  2  | 30             | 6
+  3  | 45             | 9
+  4  | 60             | 12
+  5  | 75             | 15
+  6  | 90             | 18
+  7  | 110            | 22
+  8  | 130            | 26
+  9  | 150            | 30
+
+HERO QUEST (AFp4)
+- Inspired by Dragon Clan Tasks. 
+
+BEACON OF LIGHT -> ETERNAL PEACE 
+
+Rank | Required hero level | Max HP regen/sec | Radius
+  1  | 8                   | 1%               | 700
+  2  | 16                  | 1%               | 1000
+  3  | 24                  | 2%               | 1200
+  4  | 32                  | 3%               | 2000
+
+
+
+
+
+
+KEL'THUZAD 
+-----------------
+
+
+FROST NOVA 
+- Enemy target, Glacier icon, 8 second cooldown, 90 mana, 700-1000 range.
+- Primary damage: 2 x (rank+1) x SP; other enemies: (rank+1) x SP.
+- Radius 250+50 x rank. Slows attack and movement 5 x (rank+1)%
+  for 5 seconds.
+
+DEATH AND DECAY 
+- Damage per tick: rank x SP + 0.1% x rank x enemy max HP.
+- Radius by rank: 400/450/500/550/600/700/800/900/1000.
+- Cooldown 20 seconds, 180 mana, 700-1000 range.
+
+SOUL HARVEST 
+- Passive spell damage each second: rank x SP.
+- Kel'Thuzad's normal kills have a 30% chance to grant 1 permanent base INT.
+- Bosses always grant permanent INT equal to 25% of their level, rounded
+  down (minimum 1), if Kel'Thuzad personally dealt at least 5% of their
+  maximum HP.
+
+
+FROZEN PRISON 
+- Show a frost burst and keep ice on targets for the debuff duration.
+- Duration 1.5+0.5 x rank seconds; bosses not immobilized.
+- Spell resistance reduction 
+  10/15/20/30/40/45/50/60/70; resistance floors at zero.
+- Radius 300/350/400/450/500/600/700/800/1000.
+- 25-second cooldown, 150 mana, 700-1000 range.
+
+LICH'S PHYLACTERY 
+- Instantly revives at allied base, no cooldown or normal death penalty.
+-Int and Sp 100/250/500/1000; rank 4 additionally +5 INT and +10 SP per Growth.
+
+
+ENGINEER 
+---------------
+
+
+DEPLOY TURRET 
+
+- Inherit damage, max HP and armor by rank:
+  10/15/20/25/30/35/40/45/50% 
+- Attack type and armor type follow Engineer.
+- Base turret attack cooldown 1.5 seconds, range 600.
+- HP regenerated per second at ranks 1–9 is 2/4/6/8/10/12/14/17/20.
+- Refresh stats automatically each second; same surviving unit.
+- Turret kills and boss contribution credited to Engineer.
+
+ENGINEERING 
+- Passive bonuses per rank: +100 damage, +20 armor, +10% attack speed.
+- Attack and acquisition range by rank: 600/675/750/825/900/975/1050/1125/1200.
+- Active constructs the Engineer's Workshop.
+
+
+ARTILLERY STRIKE 
+- Reveal twice the damage radius.
+- Global-range, 5 shells at one per second, 2 x rank x AGI spell damage
+  per shell. Radius 300/350/400/450/500/600/700/850/1000.
+- Cooldown 30 seconds; 120 mana. Further upgraded by technology.
+
+SALVAGE 
+- Salvage points per boss = floor(2% x rank x enemy level),
+  minimum 1. Boss kill or 5% max HP dealt by owner or owned unit.
+- Includes the existing boss list and Worker Titan-eligible level 50+
+  enemies. Master Engineer still multiplies the reward before rounding.
+- Type -salvage to check it.
+  Workshop upgrades spend these points. Rebuilding retains the balance.
+
+MASTER ENGINEER 
+- Turret inheritance multiplied by 1.2/1.4/1.7/2 by rank.
+- Engineering damage/armor/speed, artillery damage and Salvage
+  bonus multiplied by 1.1/1.2/1.35/1.5.
+
+
+WORKSHOP RESEARCH 
+Limited:
+- Targeting +100 turret range, 4 levels, costs 5/10/15/20 Salvage points.
+- Mechanisms +20% turret attack speed, 6 levels, 5/10/15/20/25/30.
+- Explosive Ammunition, 50% splash/250 radius, one level, 30.
+- Additional Shells +1, 5 levels, costs 10/20/30/40/50.
+- Improved Reloading -2 sec artillery cooldown, 5 levels, same costs.
+Unlimited (initial cost 5 Salvage points, +2 per purchased rank):
+- Weapon Improvement +100 damage; Reinforced Armor +20 armor;
+  Physical Conditioning +20 STR; Precision Training +20 AGI;
+  Technical Knowledge +20 INT; Protective Equipment +1000 HP.
+
+
+
+DEFENDER
+--------
+
+STEEL 
+- Bonus normal damage = Armor x (ability level + 1).
+  
+
+Level | Bonus armor | Stun chance | Bonus-damage multiplier*
+------|-------------|-------------|-------------------------
+  1   | +15         | 4%          | 2x
+  2   | +30         | 5%          | 3x
+  3   | +50         | 6%          | 4x
+  4   | +80         | 7%          | 5x
+  5   | +120        | 8%          | 6x
+  6   | +170        | 9%          | 7x
+  7   | +230        | 10%         | 8x
+  8   | +300        | 12%         | 9x
+  9   | +400        | 16%         | 10x
+
+
+
+DEFENDER'S ARMOR 
+
+
+Level | Bonus HP | Armor | Block amount | Spell reduction
+------|----------|-------|--------------|----------------
+  1   | 500      | 10    | 200          | 10%
+  2   | 1,000    | 20    | 400          | 15%
+  3   | 2,000    | 30    | 600          | 20%
+  4   | 3,000    | 45    | 900          | 25%
+  5   | 4,000    | 60    | 1,200        | 30%
+  6   | 5,000    | 80    | 1,600        | 40%
+  7   | 6,500    | 110   | 2,200        | 50%
+  8   | 8,000    | 150   | 3,000        | 65%
+  9   | 10,000   | 200   | 4,000        | 80%
+
+At level 9, add the following PER HERO GROWTH LEVEL:
+- +140 maximum HP.
+- +1.4 armor.
+- +56 damage blocked.
+- Block chance remains 50%; spell reduction remains 80%.
+
+
+
+
+BEASTMASTER
+-----------
+
+PERMANENT BEAR 
+- Refresh health, armor, damage and regeneration every 10 seconds,
+  using the owner's current stats, relevant ability levels and
+  applicable upgrades with the original Bear scaling rules.
+- Update the existing living Bear in place; do not replace/resummon it.
+- Preserve accumulated buffs, Holy interactions and item effects.
+
+
+
+
+NECROMANCER
+-----------
+
+PERMANENT SKELETON  AND SKELETON MAGE 
+- Automatically refresh both existing living summons every 10 seconds,
+  using the original scaling rules and current owner stats/skill levels.
+- Melee Skeleton: update maximum HP.
+- Skeleton Mage: update maximum HP and maximum mana.
+
+
+
+
+WORKER
+------
+
+TOWN HALL AND PERMANENT CONSTRUCTION
+- Permanent building construction: 1 second.
+- Permanent building upgrades at every tier: 1 second.
+- Technology research at every rank: 1 second.
+
+
+
+
+
+================================================================
+ITEMS
+================================================================
+
+CLEVERNESS TEXTS 
+---------------------
+- Every 150 seconds grant the same XP normally given by using the item,
+  based on current hero level; retain 135 mana cost per activation.
+- Work from normal inventory AND the toolbelt, without pressing a button.
+
+
+
+
+
+COMMANDER'S VOICE  AND COMMANDER'S VOICE (GROWTH) 
+----------------------------------------------------------
+- Extend the attack-speed aura to the entire playable map.
+
+
+
+
+
+
+
+WIND 
+-----------
+- Movement speed bonus: +180 
+
+
+================================================================
+GAME MECHANICS
+================================================================
+
+TOWERS — ANTI-TOWER RETALIATION
+------------------------------
+- Disable special retaliation damage from neutral enemies when towers
+  attack them, including the special penalties for attacking through
+  walls or into restricted areas.
+- Disable related scripted anti-tower retaliation checks.
+
+
+
+
+
+DOOMBRINGER — GROWTH CRAFTING
+----------------------------
+- When Growth crafting is eligible (Abyss), Doombringer  is
+  guaranteed to produce Doombringer (Growth)
+
+---------------------------------
+- Remove global one-copy-per-Growth-item-family restriction.
+- Multiple copies of the same Growth item can exist in one match.
+- Remove separate global two-award limit for the relevant
+  Abyss/Dark Wish Growth-item generation route.
+- Keep original item pools, drop chances, source eligibility, unlock
+  requirements, Growth rank progression and individual equipment rules.
+
+
+
+
 # Hero of the Empire: New Dawn 0.61b
 
 [![Download map](https://img.shields.io/badge/DOWNLOAD%20MAP-238636?style=for-the-badge)](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads)
